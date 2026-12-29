@@ -1,0 +1,55 @@
+{
+  "format": "tiji-set",
+  "version": 1,
+  "subject": "math",
+  "name": "函数的局部变化与累积量",
+  "questions": [
+    {
+      "subject": "math",
+      "stem": "某装置启动后，传感器读数为 $s(t)=t^3-6t^2+15t$。求 $0\\le t\\le 5$ 内读数变化率的最小值。",
+      "topic": "高中数学/函数与导数",
+      "difficulty": "简单",
+      "explanation": "先求变化率 $s\\prime(t)=3(t-2)^2+3$。区间包含 $t=2$，此时平方项为零，最小变化率为 $3$。",
+      "rating": 3.2,
+      "ratingSource": "内容估计",
+      "aliases": [],
+      "type": "填空题",
+      "options": [],
+      "answer": "3"
+    },
+    {
+      "subject": "math",
+      "stem": "若 $f$ 在实数轴上连续且为奇函数，则 $F(x)=\\int_0^x f(t)\\,\\mathrm{d}t$ 也是奇函数。",
+      "topic": "高等数学/定积分",
+      "difficulty": "中等",
+      "explanation": "取 $f(t)=t$，则 $F(x)=x^2/2$ 是非零偶函数。一般地，令 $t=-u$ 可得 $F(-x)=-\\int_0^x f(-u)\\,\\mathrm{d}u=F(x)$。",
+      "rating": 4.6,
+      "ratingSource": "内容估计",
+      "type": "判断题",
+      "answer": "F",
+      "options": [
+        "正确",
+        "错误"
+      ]
+    },
+    {
+      "subject": "math",
+      "stem": "设 $G(x)=\\int_{x^2}^{2x}(x+t^2)\\,\\mathrm{d}t$，求 $G\\prime(1)$。",
+      "topic": "高等数学/定积分",
+      "difficulty": "中等",
+      "explanation": "固定积分上下限时，被积函数对 $x$ 的偏导为 $1$，积分给出 $2x-x^2$。再计入上、下限的贡献，代入 $x=1$ 得 $1+2(1+4)-2(1+1)=7$。",
+      "rating": 6.5,
+      "ratingSource": "内容估计",
+      "aliases": [],
+      "type": "填空题",
+      "options": [],
+      "answer": "7"
+    }
+  ],
+  "hub": {
+    "version": 1,
+    "author": "题栈示例",
+    "created": 1798524000000,
+    "id": "a6e53739-6f6b-4ea4-ba43-a65dd7103d59"
+  }
+}
