@@ -1,0 +1,589 @@
+{
+  "format": "tiji-set",
+  "version": 1,
+  "name": "C++ Practice - Core Skills",
+  "subject": "code",
+  "hub": {
+    "version": 1,
+    "id": "5b6c8bec-f162-52ad-8e0b-73baecc067b2",
+    "created": 1798637396645,
+    "author": "wzjyc"
+  },
+  "questions": [
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-1",
+      "type": "单选题",
+      "topic": "语言基础/数值类型与运算",
+      "rating": 3.5,
+      "ratingSource": "内容估计",
+      "difficulty": "简单",
+      "stem": "Which declaration is valid inside a function?",
+      "explanation": "The literal `.1e-1` is 0.01. An exponent needs integer digits, `do` is a keyword, and an identifier cannot start with a digit.",
+      "answer": "A",
+      "options": [
+        "`double _a=1-.1e-1;`",
+        "`double b=1+5e2.5;`",
+        "`long do=0xfdaL;`",
+        "`float 2_and=1-e-3;`"
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-2",
+      "type": "单选题",
+      "topic": "控制流/布尔表达式与短路",
+      "rating": 3.6,
+      "ratingSource": "内容估计",
+      "difficulty": "简单",
+      "stem": "Given `int a(2), b(3);`, evaluate `a || ++b && 0`. What are the numerical value of the expression and the final value of `b`, in that order?",
+      "explanation": "The left operand of `||` is true. The right operand is skipped, so `b` stays 3 and the Boolean result converts to 1.",
+      "answer": "C",
+      "options": [
+        "2, 4",
+        "1, 4",
+        "1, 3",
+        "2, 3"
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-3",
+      "type": "单选题",
+      "topic": "语言基础/表达式与求值顺序",
+      "rating": 3.1,
+      "ratingSource": "内容估计",
+      "difficulty": "简单",
+      "stem": "For two distinct integers `k` and `n`, which statement has the same effect as `k=n++;`? Assume no overflow.",
+      "explanation": "Postfix increment yields the old value. The comma operator assigns that value to `k` before incrementing `n`.",
+      "answer": "A",
+      "options": [
+        "`k=n, ++n;`",
+        "`n=n+1, k=n;`",
+        "`k=++n;`",
+        "`k+=n+1;`"
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-4",
+      "type": "单选题",
+      "topic": "控制流/循环与跳转",
+      "rating": 2.9,
+      "ratingSource": "内容估计",
+      "difficulty": "简单",
+      "stem": "For an integer `i`, how many iterations does `while (i=3) i--;` perform when traced according to the loop condition?",
+      "explanation": "Each test assigns 3 to `i`. The decrement makes it 2, but the next test assigns 3 again.",
+      "answer": "D",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "It never reaches a false condition."
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-5",
+      "type": "单选题",
+      "topic": "函数/值传递与引用",
+      "rating": 3.1,
+      "ratingSource": "内容估计",
+      "difficulty": "简单",
+      "stem": "Which statement about function parameters is correct?",
+      "explanation": "A value parameter is initialized from the argument on each call. A prototype may omit parameter names, but types are required.",
+      "answer": "D",
+      "options": [
+        "A prototype may omit parameter types.",
+        "Actual arguments and formal parameters always share storage.",
+        "Every parameter lives for the entire program.",
+        "A parameter can receive its initial value when the function is called."
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-6",
+      "type": "单选题",
+      "topic": "数组与指针/指针运算",
+      "rating": 4.8,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "Start each option independently with `int a[]={1,2,3,4,5,6,7}, *p=a, *q=&a[5];`. Which expression does **not** evaluate to 5?",
+      "explanation": "`*q--` reads 6 from the old pointer. `*--q` reads element 4, `--*q` reduces 6 to 5, and the pointer difference is 5.",
+      "answer": "A",
+      "options": [
+        "`*q--`",
+        "`*--q`",
+        "`--*q`",
+        "`q-p`"
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-7",
+      "type": "单选题",
+      "topic": "函数/重载与默认参数",
+      "rating": 3.8,
+      "ratingSource": "内容估计",
+      "difficulty": "简单",
+      "stem": "Which function declaration is invalid on its own?",
+      "explanation": "After an ordinary parameter with a default argument, each following ordinary parameter must also have a default available.",
+      "answer": "C",
+      "options": [
+        "`int function(int m, int n);`",
+        "`int function(int, int);`",
+        "`int function(int m=3, int n);`",
+        "`int function(int &m, int n);`"
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-8",
+      "type": "单选题",
+      "topic": "数组与指针/字符数组与字符串",
+      "rating": 4.4,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "What does this function do? Assume a valid null-terminated source and a separate destination with sufficient space.\n\n```cpp\nvoid fun(char s1[], char *s2) {\n    while (*s2++ = *s1++);\n}\n```",
+      "explanation": "Each test assigns one character from `s1` to `s2` and advances both pointers. Copying the terminating zero ends the loop.",
+      "answer": "B",
+      "options": [
+        "Compares strings",
+        "Copies a string",
+        "Concatenates strings",
+        "Reverses a string"
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-9",
+      "type": "单选题",
+      "topic": "类与对象/构造与初始化列表",
+      "rating": 3.3,
+      "ratingSource": "内容估计",
+      "difficulty": "简单",
+      "stem": "Which statement about C++ constructors is **false**?",
+      "explanation": "A class may define multiple constructors with different parameter lists. Constructors have no return type.",
+      "answer": "C",
+      "options": [
+        "A constructor cannot declare a void return type.",
+        "Creating an object can invoke its constructor automatically.",
+        "Constructors cannot be overloaded.",
+        "A constructor declaration uses the class name."
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-10",
+      "type": "单选题",
+      "topic": "类与对象/构造与初始化列表",
+      "rating": 3.4,
+      "ratingSource": "内容估计",
+      "difficulty": "简单",
+      "stem": "Assume `MyClass` has an accessible default constructor. How many times is it invoked by `MyClass a[4], *p[5];`?",
+      "explanation": "The first array contains four objects. The second contains pointers only.",
+      "answer": "C",
+      "options": [
+        "2",
+        "5",
+        "4",
+        "9"
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-11",
+      "type": "单选题",
+      "topic": "继承与多态/继承与基类初始化",
+      "rating": 3.6,
+      "ratingSource": "内容估计",
+      "difficulty": "简单",
+      "stem": "Which statement about base and derived classes is correct?",
+      "explanation": "C++ permits multiple inheritance. Private base members are restricted, and base construction finishes before the derived constructor body begins.",
+      "answer": "D",
+      "options": [
+        "A class can have at most one direct base class.",
+        "A derived member function can access every base member directly.",
+        "The derived constructor must call the base constructor in its body.",
+        "A derived class can define new members in addition to inherited ones."
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-12",
+      "type": "单选题",
+      "topic": "类与对象/封装与访问控制",
+      "rating": 4.1,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "Which base member can unrelated external code normally access through a derived object? Assume no extra using declarations or friendship.",
+      "explanation": "Public inheritance preserves public access. Private inheritance makes inherited public members private in the derived class.",
+      "answer": "A",
+      "options": [
+        "A public member under public inheritance",
+        "A private member under public inheritance",
+        "A protected member under public inheritance",
+        "A public member under private inheritance"
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-13",
+      "type": "单选题",
+      "topic": "继承与多态/虚函数与动态绑定",
+      "rating": 4.5,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "Which statement about dynamic dispatch in C++ is **false**?",
+      "explanation": "An unqualified virtual call can select the final overrider according to the dynamic type of the object.",
+      "answer": "D",
+      "options": [
+        "It relies on virtual functions.",
+        "The dynamic type can determine the implementation at run time.",
+        "A base pointer or reference can dispatch a call to a derived override.",
+        "The selected override is always determined solely by the static type at compile time."
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · I-14",
+      "type": "单选题",
+      "topic": "输入输出/文件读写",
+      "rating": 3.7,
+      "ratingSource": "内容估计",
+      "difficulty": "简单",
+      "stem": "Given `int a=400; fstream aa(\"bb.txt\", ios::out);`, which statement writes the decimal text `400` to the open file? Assume default formatting and normal standard output.",
+      "explanation": "Formatted insertion writes the digits to `aa`. The function `put` writes a single character.",
+      "answer": "B",
+      "options": [
+        "`cout << a;`",
+        "`aa << a;`",
+        "`bb << a;`",
+        "`aa.put(a);`"
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · II-1",
+      "type": "读程序题",
+      "topic": "控制流/布尔表达式与短路",
+      "rating": 5.1,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "Write the exact standard output of this C++14 program.\n\n```cpp\n#include <iostream>\n#include <cstring>\nusing namespace std;\n\nint main() {\n    int a=1, b=5, c=0, d=3;\n    int x1=(a && b || (++c));\n    int x2=++a || ++b && ++c;\n    a=-1;\n    int x3=++a && ++b && ++c;\n    int x4=a>b ? a+1 : c<d ? c+3 : d+1;\n    cout << x1 << \" \" << x2 << \" \" << c << \" \" << x4 << endl;\n}\n```",
+      "explanation": "The first two expressions short-circuit on true. The third starts with `++a` yielding zero, so `c` is never incremented. The conditional selects `c+3`.",
+      "answer": "1 1 0 3"
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · II-2",
+      "type": "读程序题",
+      "topic": "控制流/循环与跳转",
+      "rating": 4.6,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "Write the exact standard output of this C++14 program.\n\n```cpp\n#include <iostream>\n#include <cstring>\nusing namespace std;\n\nint main() {\n    for (int i=1; i<=4; i++) {\n        for (int j=1; j<=4-i; j++) cout << \"+\";\n        for (int k=0; k<=2*i+1; k++)\n            if (k<=3) cout << \"$\";\n            else cout << \"*\";\n        cout << endl;\n    }\n}\n```",
+      "explanation": "The rows begin with 3, 2, 1 and 0 plus signs. The first four values of `k` print dollar signs. The remaining iterations print 0, 2, 4 and 6 stars.",
+      "answer": "+++$$$$\n++$$$$**\n+$$$$****\n$$$$******"
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · II-3",
+      "type": "读程序题",
+      "topic": "技巧/线性扫描与统计",
+      "rating": 4.8,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "Write the exact standard output of this C++14 program.\n\n```cpp\n#include <iostream>\n#include <cstring>\nusing namespace std;\n\nint main() {\n    int i, j, k[26]={0};\n    char s[]=\"I love c++ very much!\";\n    for (i=0; s[i]; i++)\n        if (s[i]>='a' && s[i]<='z') k[s[i]-'a']++;\n    for (j=0,i=1; i<26; i++)\n        if (k[i]>k[j]) j=i;\n    cout << char(j+'a') << ' ' << k[j] << endl;\n}\n```",
+      "explanation": "The letters c, e and v occur twice. The strict comparison keeps the alphabetically earliest maximum.",
+      "answer": "c 2"
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · II-4",
+      "type": "读程序题",
+      "topic": "内存与资源/存储期与生命周期",
+      "rating": 4.7,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "Write the exact standard output of this C++14 program.\n\n```cpp\n#include <iostream>\n#include <cstring>\nusing namespace std;\n\nint f(int n, int s[]) {\n    static int m=s[n];\n    return m+s[n];\n}\nint main() {\n    int s[]={5,4,3,2,1};\n    for (int i=1; i<=3; i++) cout << f(i,s) << endl;\n}\n```",
+      "explanation": "The first call initializes `m` to 4. Each call adds the current array entry to the same 4.",
+      "answer": "8\n7\n6"
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · II-5",
+      "type": "读程序题",
+      "topic": "类与对象/析构与销毁顺序",
+      "rating": 6.2,
+      "ratingSource": "内容估计",
+      "difficulty": "困难",
+      "stem": "Write the exact standard output of this C++14 program.\n\n```cpp\n#include <iostream>\n#include <cstring>\nusing namespace std;\n\nclass A {\n    int a;\npublic:\n    A(int i=0): a(i) { cout << a << \"constructor\\n\"; }\n    ~A() { cout << a << \"distructor\\n\"; }\n};\nclass B : public A {\n    A a;\n    int b;\npublic:\n    B(int i=1,int j=2): a(i), b(j) { cout << b << \"constructor\\n\"; }\n    ~B() { cout << b << \"distructor\\n\"; }\n};\nint main() {\n    B ob1;\n    A ob2;\n}\n```",
+      "explanation": "Construct the base, then the member, then the derived body, and finally `ob2`. Destruction reverses that order. The spelling `distructor` is part of the printed text.",
+      "answer": "0constructor\n1constructor\n2constructor\n0constructor\n0distructor\n2distructor\n1distructor\n0distructor"
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · II-6",
+      "type": "读程序题",
+      "topic": "内存与资源/动态分配与释放",
+      "rating": 4.5,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "Write the exact standard output of this C++14 program.\n\n```cpp\n#include <iostream>\n#include <cstring>\nusing namespace std;\n\nclass stud {\n    char *name;\n    float s[3];\npublic:\n    stud(const char *n, float p1[3]);\n    ~stud();\n    void print() {\n        cout << name << \" scores:\";\n        for (int i=0; i<3; i++) cout << \" \" << s[i];\n        cout << endl;\n    }\n};\nstud::stud(const char *n, float p1[3]) {\n    name=new char[strlen(n)+1];\n    strcpy(name,n);\n    for (int i=0; i<3; i++) s[i]=p1[i];\n    cout << \"constructor\" << endl;\n}\nstud::~stud() {\n    if (name) delete[] name;\n    name=0;\n    cout << \"destructor\" << endl;\n}\nint main() {\n    float ss[3]={75,86,98};\n    stud p1(\"li\",ss);\n    p1.print();\n}\n```",
+      "explanation": "Construction copies the name and scores. The print method runs once. The local object is destroyed when main returns.",
+      "answer": "constructor\nli scores: 75 86 98\ndestructor"
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · III-1",
+      "type": "补全题",
+      "topic": "控制流/循环与数位拆分",
+      "rating": 5.4,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "Read integers until the first value from 10 through 10000 inclusive. Print YES if all its digits are identical and NO otherwise. A valid value is guaranteed. Do not print a prompt.\n\nFill the four blanks in order. The semicolons shown are already supplied.\n\n```cpp\n#include <iostream>\n#include <fstream>\n#include <cstdlib>\nusing namespace std;\nint main() {\n    int a,r1,r2;\n    do { cin >> a; } while ([1]____);\n    do {\n        r1=a%10;\n        [2]____;\n        a/=10;\n    } while ([3]____);\n    if ([4]____) cout << \"NO\";\n    else cout << \"YES\";\n}\n```",
+      "explanation": "Compare the last two digits before each division by ten. Stop at the first mismatch or when only one digit remains. The last comparison determines the answer.",
+      "title": "Repeated Digits",
+      "template": "#include <iostream>\n#include <fstream>\n#include <cstdlib>\nusing namespace std;\nint main() {\n    int a,r1,r2;\n    do { cin >> a; } while ({{1}});\n    do {\n        r1=a%10;\n        {{2}};\n        a/=10;\n    } while ({{3}});\n    if ({{4}}) cout << \"NO\";\n    else cout << \"YES\";\n}",
+      "slots": 4,
+      "reference": [
+        "a<10 || a>10000",
+        "r2=(a/10)%10",
+        "a>=10 && r1==r2",
+        "r1!=r2"
+      ],
+      "tests": [
+        {
+          "input": "0 10001 1111\n",
+          "output": "YES"
+        },
+        {
+          "input": "10\n",
+          "output": "NO"
+        },
+        {
+          "input": "11\n",
+          "output": "YES"
+        },
+        {
+          "input": "1211\n",
+          "output": "NO"
+        },
+        {
+          "input": "10000\n",
+          "output": "NO"
+        },
+        {
+          "input": "2111\n",
+          "output": "NO"
+        },
+        {
+          "input": "9 99 21\n",
+          "output": "YES"
+        },
+        {
+          "input": "9998\n",
+          "output": "NO"
+        }
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · III-2",
+      "type": "补全题",
+      "topic": "数组与指针/字符数组",
+      "rating": 5.7,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "Read two lines st and dt, then a non-space character toFind that occurs in st. Keep st through the first occurrence of toFind and replace everything after it with dt. Print the resulting line. Each string, including the result, fits in 79 characters.\n\nFill the four blanks in order. The semicolons shown are already supplied.\n\n```cpp\n#include <iostream>\n#include <fstream>\n#include <cstdlib>\nusing namespace std;\nvoid stcpy(char *d, char *s, char c) {\n    for (; [1]____; s++);\n    while (*d) {\n        *++s=*d;\n        [2]____;\n    }\n    [3]____;\n}\nint main() {\n    char st[80],dt[80],toFind;\n    cin.getline(st,80);\n    cin.getline(dt,80);\n    cin >> toFind;\n    [4]____;\n    cout << st << endl;\n}\n```",
+      "explanation": "Leave s on the matching character. Advance before writing each new character, then write the null terminator even if dt is empty.",
+      "title": "Replace a Suffix",
+      "template": "#include <iostream>\n#include <fstream>\n#include <cstdlib>\nusing namespace std;\nvoid stcpy(char *d, char *s, char c) {\n    for (; {{1}}; s++);\n    while (*d) {\n        *++s=*d;\n        {{2}};\n    }\n    {{3}};\n}\nint main() {\n    char st[80],dt[80],toFind;\n    cin.getline(st,80);\n    cin.getline(dt,80);\n    cin >> toFind;\n    {{4}};\n    cout << st << endl;\n}",
+      "slots": 4,
+      "reference": [
+        "*s!=c",
+        "++d",
+        "*++s='\\0'",
+        "stcpy(dt,st,toFind)"
+      ],
+      "tests": [
+        {
+          "input": "student\nabc\nu\n",
+          "output": "stuabc"
+        },
+        {
+          "input": "abab\nxy\na\n",
+          "output": "axy"
+        },
+        {
+          "input": "hi\n\ni\n",
+          "output": "hi"
+        },
+        {
+          "input": "word\n\nw\n",
+          "output": "w"
+        },
+        {
+          "input": "x y\nA B\ny\n",
+          "output": "x yA B"
+        },
+        {
+          "input": "k\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nk\n",
+          "output": "kaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · III-3",
+      "type": "补全题",
+      "topic": "文件与流/文本文件",
+      "rating": 5.1,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "Read a line of at most 99 ASCII characters ending in an exclamation mark. Write everything before the first ! to `test.txt`, converting lowercase English letters to uppercase. Keep spaces and punctuation. Do not print to the console. Use one statement or expression per blank and no comma operators.\n\nFill the four blanks in order. The semicolons shown are already supplied.\n\n```cpp\n#include <iostream>\n#include <fstream>\n#include <cstdlib>\nusing namespace std;\nint main() {\n    char str[100];\n    int i=0;\n    [1]____;\n    if (!f) exit(1);\n    cin.getline(str,100);\n    while (str[i] && [2]____) {\n        if (str[i]>='a' && str[i]<='z') [3]____;\n        f.put(str[i]);\n        [4]____;\n    }\n    f.close();\n}\n```",
+      "explanation": "Open the output stream, stop before the delimiter and advance exactly once per character. Only lowercase letters need the ASCII case offset.",
+      "title": "Uppercase File",
+      "template": "#include <iostream>\n#include <fstream>\n#include <cstdlib>\nusing namespace std;\nint main() {\n    char str[100];\n    int i=0;\n    {{1}};\n    if (!f) exit(1);\n    cin.getline(str,100);\n    while (str[i] && {{2}}) {\n        if (str[i]>='a' && str[i]<='z') {{3}};\n        f.put(str[i]);\n        {{4}};\n    }\n    f.close();\n}",
+      "slots": 4,
+      "reference": [
+        "ofstream f(\"test.txt\")",
+        "str[i]!='!'",
+        "str[i]-='a'-'A'",
+        "++i"
+      ],
+      "tests": [
+        {
+          "input": "Milk 42!\n",
+          "output": "",
+          "emptyOutput": true,
+          "outputName": "test.txt",
+          "fileOutput": "MILK 42"
+        },
+        {
+          "input": "!\n",
+          "output": "",
+          "emptyOutput": true,
+          "outputName": "test.txt",
+          "fileOutput": ""
+        },
+        {
+          "input": "aZz.,9!\n",
+          "output": "",
+          "emptyOutput": true,
+          "outputName": "test.txt",
+          "fileOutput": "AZZ.,9"
+        },
+        {
+          "input": " a b!\n",
+          "output": "",
+          "emptyOutput": true,
+          "outputName": "test.txt",
+          "fileOutput": " A B"
+        },
+        {
+          "input": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx!\n",
+          "output": "",
+          "emptyOutput": true,
+          "outputName": "test.txt",
+          "fileOutput": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        }
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · III-4",
+      "type": "补全题",
+      "topic": "数据结构/单链表",
+      "rating": 5.9,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "The head node is a sentinel. Return the zero-based index of the first largest character and store that character in x. Return -1 for an empty list. The driver reads a line of up to 80 ASCII letters and prints the index followed by the character, if any.\n\nFill the four blanks in order. The semicolons shown are already supplied.\n\n```cpp\n#include <iostream>\n#include <fstream>\n#include <cstdlib>\nusing namespace std;\nstruct Node { char data; Node *next; };\nclass Chain {\npublic:\n    Node *head;\n    int Maxnode(char &);\n};\nint Chain::Maxnode(char &x) {\n    int i,j;\n    Node *p,*q;\n    if ([1]____) return -1;\n    i=0; p=head->next; x=p->data; j=1;\n    [2]____;\n    while (q!=NULL) {\n        if (p->data<q->data) { p=q; i=j; x=q->data; }\n        [3]____;\n        j++;\n    }\n    [4]____;\n}\n```",
+      "explanation": "Start with the first real node as the best candidate. Use a strict comparison to keep the earliest maximum. Advance the scan pointer and index together.",
+      "title": "First Maximum",
+      "template": "#include <iostream>\n#include <fstream>\n#include <cstdlib>\nusing namespace std;\nstruct Node { char data; Node *next; };\nclass Chain {\npublic:\n    Node *head;\n    int Maxnode(char &);\n};\nint Chain::Maxnode(char &x) {\n    int i,j;\n    Node *p,*q;\n    if ({{1}}) return -1;\n    i=0; p=head->next; x=p->data; j=1;\n    {{2}};\n    while (q!=NULL) {\n        if (p->data<q->data) { p=q; i=j; x=q->data; }\n        {{3}};\n        j++;\n    }\n    {{4}};\n}\nint main() {\n    char a[81],x; cin.getline(a,81);\n    Node b[81]={}; Chain c; c.head=b;\n    for(int i=0;a[i];++i){b[i].next=b+i+1;b[i+1].data=a[i];}\n    int j=c.Maxnode(x); cout<<j;\n    if(j>=0) cout<<\" \"<<x;\n}",
+      "slots": 4,
+      "reference": [
+        "head->next==nullptr",
+        "q=p->next",
+        "q=q->next",
+        "return i"
+      ],
+      "tests": [
+        {
+          "input": "azaaz\n",
+          "output": "1 z"
+        },
+        {
+          "input": "\n",
+          "output": "-1"
+        },
+        {
+          "input": "a\n",
+          "output": "0 a"
+        },
+        {
+          "input": "zyx\n",
+          "output": "0 z"
+        },
+        {
+          "input": "ABC\n",
+          "output": "2 C"
+        },
+        {
+          "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab\n",
+          "output": "79 b"
+        }
+      ]
+    },
+    {
+      "subject": "code",
+      "source": "C++ Practice · IV-1",
+      "type": "手写程序",
+      "topic": "数组与指针/二维数组与下标映射",
+      "rating": 5.6,
+      "ratingSource": "内容估计",
+      "difficulty": "中等",
+      "stem": "Implement only `void fun(int input[9], int output[3][3])`. Put one maximum in the center. Place the eight remaining values in nondecreasing order clockwise around the perimeter, starting at the top left and moving right. Keep repeated values. The driver reads nine signed 32-bit integers and prints three rows. The standard headers <algorithm> and <iostream> are provided.\n\nExample input\n\n```\n9 12 3 -8 12 4 20 -16 7\n```\n\nExample output\n\n```\n-16 -8 3\n12 20 4\n12 9 7\n```",
+      "explanation": "Sort once. Reserve index 8 for the center. Walk the top row, the right edge, the bottom row in reverse and the left edge. The bottom-left cell receives index 6.",
+      "title": "Clockwise Matrix",
+      "template": "#include <iostream>\n#include <algorithm>\nusing namespace std;\n{{1}}\nint main() {\n    int a[9],b[3][3]={};\n    for(int &x:a) cin>>x;\n    fun(a,b);\n    for(auto &row:b) cout<<row[0]<<\" \"<<row[1]<<\" \"<<row[2]<<\"\\n\";\n}",
+      "starter": "void fun(int input[9], int output[3][3]) {\n    \n}",
+      "slots": 1,
+      "reference": [
+        "void fun(int input[9], int output[3][3]) {\n    std::sort(input,input+9);\n    int pos[9]={0,1,2,5,8,7,6,3,4};\n    for(int i=0;i<9;i++) output[pos[i]/3][pos[i]%3]=input[i];\n}"
+      ],
+      "tests": [
+        {
+          "input": "9 12 3 -8 12 4 20 -16 7\n",
+          "output": "-16 -8 3\n12 20 4\n12 9 7"
+        },
+        {
+          "input": "0 1 2 3 4 5 6 7 8\n",
+          "output": "0 1 2\n7 8 3\n6 5 4"
+        },
+        {
+          "input": "9 8 7 6 5 4 3 2 1\n",
+          "output": "1 2 3\n8 9 4\n7 6 5"
+        },
+        {
+          "input": "0 0 0 0 0 0 0 0 0\n",
+          "output": "0 0 0\n0 0 0\n0 0 0"
+        },
+        {
+          "input": "-2 -3 -4 -1 -1 -2 -3 -4 -5\n",
+          "output": "-5 -4 -4\n-1 -1 -3\n-2 -2 -3"
+        },
+        {
+          "input": "2147483647 -2147483648 3 0 1 2 3 4 5\n",
+          "output": "-2147483648 0 1\n5 2147483647 2\n4 3 3"
+        },
+        {
+          "input": "1 9 2 9 3 9 4 9 5\n",
+          "output": "1 2 3\n9 9 4\n9 9 5"
+        }
+      ]
+    }
+  ]
+}
